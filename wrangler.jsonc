@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "stock-demand-intelligence",
+  "name": "nghiencuutaichinh",
   "main": "src/worker/index.ts",
   "compatibility_date": "2026-04-01",
   "compatibility_flags": ["nodejs_compat"],
@@ -19,7 +19,7 @@
     {
       "binding": "DB",
       "database_name": "stock-demand-db",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "50f1ca99-81e8-41e3-ba40-d20a696117a0",
       "migrations_dir": "migrations"
     }
   ]
